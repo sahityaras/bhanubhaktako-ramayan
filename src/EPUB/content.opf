@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2025-08-30T21:16:24Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20250830211624</dc:identifier>
+    <dc:title>भानुभक्तको रामायण</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">भानुभक्त आचार्य</dc:creator>
+    <dc:date>2025-08-30T21:16:24Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <source_publisher>साझा प्रकाशन</source_publisher>
+    <source_edition>चौथो</source_edition>
+    <source_year>२०६८</source_year>
+    <source_isbn>978-9937-32-044-3</source_isbn>
+    <book_about>भानुभक्तको रामायण भानुभक्त आचार्यले वेदव्यासद्वारा संस्कृत भाषामा लेखिएको अध्यात्म रामायणको विषयवस्तुलाई नेपाली भाषामा लेखिएको ग्रन्थ हो। यस महाकाव्यमा कविको कवित्व र आफ्नै मौलिकता झल्किएको छ। नेपाली साहित्यको स्तम्भ मानिने भानुभक्तीय रामायणकै आधारमा नेपाली साहित्यलाई विभिन्न कालखण्डमा वर्गीकरण पनि गर्न खोजिएको छ।&#13;
+&#13;
+विभिन्न काण्ड र यसका विषय –&#13;
+बाल काण्ड : यसमा भगवान राम तथा उनकादाजुभाइहरूको जन्म र यौवन काल एवम् राम र लक्ष्मणका पराक्रमहरूको वर्णन गरिएको, सीताको स्वयम्बर र राम सीताको विवाहको वर्णन&#13;
+अयोध्या काण्ड : रामको वनवास र दशरथको मृत्युको विवरण, भरतको दाजुप्रतिको भातृप्रेम&#13;
+अरण्य काण्ड	: रामले वनबासका क्रममा गरेका यात्राहरूको विवरण, रावणद्वारा सीता हरण&#13;
+किष्किन्धा काण्ड : राम र लक्ष्मणको हनुमानसँगको भेट, रामबाट बालीमाथि वाण प्रहार, शुग्रिब राजा घोषित&#13;
+सुन्दर काण्ड : हनुमानको लङ्का यात्रा, सीतासँगको भेट&#13;
+युद्ध काण्ड : वानर र लङ्का सेनाको युद्द वर्णन् र राम-लक्ष्मणको पराक्रम&#13;
+उत्तर काण्ड : सीताको अग्नि परीक्ष, रामको मृत्युवरण आदिका वर्णन</book_about>
+    <book_genre>महाकाव्य, काव्य</book_genre>
+    <book_slug>bhanubhaktako-ramayan</book_slug>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="../styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/shribaalkanda.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/shriayodhyakanda.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/shriaranyakanda.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/shrikishkindhakanda.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/shrisundarakanda.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/shriyuddhakanda.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/shriuttarakanda.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+  </spine>
+</package>
